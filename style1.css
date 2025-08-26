@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+
+}
+.container{
+    background-image: url(./images/indexbg.jpg);
+    background-size: cover;
+    height: 100vh;
+}
+.button1{
+    padding: 10px 19px;
+    font-size: 30px;
+    align-items: center;
+    margin-top: 550px;
+    margin-left: 650px;
+    color: blue;
+    font-weight: 800;
+    border-radius: 100px;
+    background-color: yellow;
+    box-shadow:black;
+}
+.button1:hover{
+    background-color: red;
+    color: yellow;
+}
+

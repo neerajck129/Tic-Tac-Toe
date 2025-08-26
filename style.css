@@ -1,0 +1,87 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Roboto", sans-serif;
+    
+}
+.background{
+    background-image:url(./images/gamebg.jpg);
+    background-size: cover;
+    height: 100vh;
+    padding-top: 1px;
+}
+.title{
+   
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 40px;
+    margin-top: 10%;
+}
+#t1{
+    color: #FADA68;
+}
+#t2{
+    color: #E972FF;
+}
+#t3{
+    color: #4FFAFE;
+}
+.display{
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.hide{
+  display: none;
+}
+.container{
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    grid-template-rows: repeat(3,100px);
+    max-width: 300px;
+    gap: 5px;
+}
+.tile{
+    background-color: yellow;
+    border: 5px solid white;
+    min-width: 100px;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    cursor: pointer;
+    font-weight: 900;
+     
+}
+.tile:hover{
+    background-color: rgb(214, 214, 36);
+}
+.playerX{
+    color: rgb(255, 0, 0);
+}
+.playerO{
+    color: rgb(0, 47, 255);
+}
+.controls{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+#reset{
+    background-color: rgb(255, 255, 0);
+    color: red;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    font-size: 20px;
+    margin-left: 1rem;
+    cursor: pointer;
+    padding: 10px 18px;
+}
